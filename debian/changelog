@@ -1,3 +1,12 @@
+wpa (2:2.10-deepin12) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-149800 (high) - DPP: Discard DPP GAS requests in
+    AP mode if no global DPP context   Upstream:
+    https://git.w1.fi/cgit/hostap/patch/?id=371e4459145c45f41488a5b87859
+    36d9d9cb1151
+
+ -- deepin-ci-robot <packages@deepin.org>  Sat, 12 Dec 2026 12:10:58 +0800
+
 wpa (2:2.10-deepin11) unstable; urgency=medium
 
     * fix: allow TLS 1.0/1.1 for EAP peer to keep compatibility with legacy
